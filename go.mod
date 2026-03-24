@@ -1,3 +1,3 @@
-module github.com/gillmer-industries/logpane/lpx
+module github.com/logpane/lpx
 
 go 1.23.5

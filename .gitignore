@@ -1,0 +1,7 @@
+lpx
+lpx-*
+dist/
+npm/bin/lpx
+npm/bin/lpx.exe
+npm/node_modules/
+.DS_Store

@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/gillmer-industries/logpane/lpx/internal/jsonrpc"
-	"github.com/gillmer-industries/logpane/lpx/internal/reporter"
+	"github.com/logpane/lpx/internal/jsonrpc"
+	"github.com/logpane/lpx/internal/reporter"
 )
 
 // Proxy is a reverse proxy for SSE-based MCP servers.

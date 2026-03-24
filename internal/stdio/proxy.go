@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/gillmer-industries/logpane/lpx/internal/jsonrpc"
-	"github.com/gillmer-industries/logpane/lpx/internal/reporter"
+	"github.com/logpane/lpx/internal/jsonrpc"
+	"github.com/logpane/lpx/internal/reporter"
 )
 
 // Proxy wraps an MCP server process, intercepting stdin/stdout JSON-RPC traffic.

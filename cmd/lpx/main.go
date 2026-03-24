@@ -9,9 +9,9 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/gillmer-industries/logpane/lpx/internal/reporter"
-	"github.com/gillmer-industries/logpane/lpx/internal/sseproxy"
-	"github.com/gillmer-industries/logpane/lpx/internal/stdio"
+	"github.com/logpane/lpx/internal/reporter"
+	"github.com/logpane/lpx/internal/sseproxy"
+	"github.com/logpane/lpx/internal/stdio"
 )
 
 const version = "0.1.0"
